@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikkei Display</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script>
+        const sticker = "^N225";
+    </script>
+    <script src="./script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-flex">
+            <span class="title-ja">日経平均株価</span>
+            <span class="title-en">Nikkei 225</span>
+        </div>
+        <div class="header-status">
+            <div class="status-head">
+                <p>最終取得:</p>
+                <p>ﾏｰｹｯﾄ更新:</p>
+            </div>
+            <div>
+                <p id="last-updated">Loading......</p>
+                <p id="data-updated">0000/00/00 00:00:00</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="columns">
+            <div>
+                <span class="now-title">現在値</span><br>
+                <span class="now-en">Current</span>
+            </div>
+            <div id="price-bg" class="now-container">
+                <span id="market-price">---.-</span>
+            </div>
+        </div>
+        <div class="columns">
+            <div class="mini-title-container">
+                <span class="mini-title">前日比</span><br>
+                <span class="mini-en">Change</span>
+            </div>
+            <div id="change-bg" class="mini-container">
+                <span id="market-change">---.-</span>
+            </div>
+        </div>
+        <div class="big-columns">
+            <div class="mini-title-columns">
+                <div class="mini-title-container">
+                    <span class="mini-title">始値</span><br>
+                    <span class="mini-en">Open</span>
+                </div>
+                <div class="mini-title-container">
+                    <span class="mini-title">高値</span><br>
+                    <span class="mini-en">High</span>
+                </div>
+                <div class="mini-title-container">
+                    <span class="mini-title">安値</span><br>
+                    <span class="mini-en">Low</span>
+                </div>
+            </div>
+            <div class="big-container">
+                <span id="market-open" class="big-value">---.-</span>
+                <span id="market-high" class="big-value">---.-</span>
+                <span id="market-low" class="big-value">---.-</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
